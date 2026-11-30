@@ -1,0 +1,11 @@
+@EndUserText.label: 'Berechtigung'
+@MappingRole: true
+define role Z12_R_17DEPARTMENT {
+    grant
+        select
+            on
+                Z12_R_17DEPARTMENT
+                    where
+                        inheriting conditions from entity Z12_R_17Department;
+                        
+}

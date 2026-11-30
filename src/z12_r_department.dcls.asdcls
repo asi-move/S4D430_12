@@ -1,0 +1,12 @@
+@EndUserText.label: 'Rolle Department'
+@MappingRole: true
+define role Z12_R_DEPARTMENT {
+    grant 
+        select
+            on
+                Z12_R_17DEPARTMENT
+//                    where
+//                        (entity_element_1, entity_element_2) = aspect pfcg_auth(authorization_object, authorization_field_1, authorization_field_2, filter_field_1 = 'filter_value_1');
+
+  where ( Id ) = aspect pfcg_auth( Z12DPMENT, Z12DPMNT, ACTVT = '03' );                      
+}

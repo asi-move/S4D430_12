@@ -6,7 +6,8 @@ define role Z12CUSTOMERS_R {
             on
                 Z12CUSTOMERS_R
                     where
-                        postcode    =   '10%'
-                     or postcode    =   '80331';
+//                        postcode    =   '10%'
+//                     or postcode    =   '80331';
+                      ( postcode) = aspect pfcg_auth( Z12PCODE, Z12PCODE, ACTVT = '03' );
                         
 }

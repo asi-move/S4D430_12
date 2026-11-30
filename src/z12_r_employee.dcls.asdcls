@@ -1,0 +1,10 @@
+@EndUserText.label: 'Rolle mit PFCG-Aspekt definieren'
+@MappingRole: true
+define role Z12_R_EMPLOYEE {
+    grant 
+        select
+            on
+                Z12_R_17EMPLOYEE
+                    where
+                         ( departmentid ) = aspect pfcg_auth(Z12DPMENT, Z12DPMNT, ACTVT = '03');
+}
