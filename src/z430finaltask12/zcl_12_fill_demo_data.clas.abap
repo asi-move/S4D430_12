@@ -23,9 +23,12 @@ CLASS zcl_12_fill_demo_data IMPLEMENTATION.
     " 1. Kundenadressen
     DATA lt_customers TYPE TABLE OF z12customers.
     lt_customers = VALUE #(
-      ( client = sy-mandt customerid = '0000000001' first_name = 'Anna Alessa'  last_name = 'Buzel'    city = 'Berlin'    street = 'Hauptstr. 1'    postcode = '10115' )
-      ( client = sy-mandt customerid = '0000000002' first_name = 'Max'   last_name = 'Mustermann' city = 'München'   street = 'Marienplatz 5'  postcode = '80331' )
-      ( client = sy-mandt customerid = '0000000003' first_name = 'Laura' last_name = 'Weber'      city = 'Hamburg'   street = 'Hafenstraße 12' postcode = '20359' )
+      ( client = sy-mandt customerid = '0000000001' first_name = 'Anna Alessa'  last_name = 'Buzel'    city = 'Berlin'    street = 'Hauptstr. 1'    postcode = '10115' zzemail_zag = 'anna.schmidt@example.com'
+        zzphone_zag = '+49 30 123456' )
+      ( client = sy-mandt customerid = '0000000002' first_name = 'Max'   last_name = 'Mustermann' city = 'München'   street = 'Marienplatz 5'  postcode = '80331' zzemail_zag = 'mmna.mm@example.com'
+        zzphone_zag = '+49 30 198765' )
+      ( client = sy-mandt customerid = '0000000003' first_name = 'Laura' last_name = 'Weber'      city = 'Hamburg'   street = 'Hafenstraße 12' postcode = '20359' zzemail_zag = 'ant.stt@example.com'
+        zzphone_zag = '+49 30 543210' )
     ).
     INSERT z12customers FROM TABLE @lt_customers.
 

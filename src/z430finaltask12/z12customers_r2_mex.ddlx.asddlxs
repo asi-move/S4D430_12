@@ -2,8 +2,9 @@
 annotate view Z12CUSTOMERS_R2
     with 
 {
-           @EndUserText.label: 'Sdadt/Wohnort'
+      @EndUserText.label: 'Sdadt/Wohnort'
         City; 
       @EndUserText.label: 'Straße/Strasse'
         Street;
+    
 }
