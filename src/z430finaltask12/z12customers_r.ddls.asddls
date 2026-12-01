@@ -12,3 +12,4 @@ define view entity Z12CUSTOMERS_R as select from z12customers
     street,
     postcode
 }
+//  ALT<-----

@@ -1,0 +1,11 @@
+@EndUserText.label: 'Access control R2'
+@MappingRole: true
+define role Z12CUSTOMERS_R2 {
+    grant 
+        select
+            on
+                Z12CUSTOMERS_R2
+                    where
+                        ( postcode) = aspect pfcg_auth( Z12PCODE, Z12PCODE, ACTVT = '03' );
+                        
+}
